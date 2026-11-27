@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly AI Digest — 27.11.2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; background: #f5f5f5; color: #111827; max-width: 600px; margin: 0 auto; padding: 32px 16px; line-height: 1.6; direction: rtl; text-align: right; }
+  .header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 28px 24px 24px; margin-bottom: 16px; text-align: right; direction: rtl; }
+  .header-eyebrow { font-size: 11px; font-weight: 600; color: #9ca3af; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; }
+  .header h1 { font-size: 26px; font-weight: 700; color: #111827; letter-spacing: -0.5px; margin-bottom: 6px; }
+  .header .date { font-size: 13px; color: #6b7280; margin-bottom: 8px; }
+  .header-meta { display: inline-block; font-size: 11px; color: #9ca3af; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 999px; padding: 3px 10px; margin-top: 4px; }
+  .tldr { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px 20px 12px; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .tldr-title { font-size: 10px; font-weight: 700; color: #9ca3af; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; display: block; }
+  .tldr-row { padding: 10px 0; border-bottom: 1px solid #f3f4f6; direction: rtl; text-align: right; }
+  .tldr-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .tldr-label { display: block; font-size: 10px; font-weight: 600; color: #9ca3af; margin-bottom: 3px; text-align: right; letter-spacing: 0.5px; }
+  .tldr-text { display: block; font-size: 13px; color: #374151; text-align: right; line-height: 1.5; }
+  .section { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .section-header { display: block; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .section-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.3px; }
+  .badge-dev { background: #f3f0ff; color: #7c3aed; }
+  .badge-design { background: #eff6ff; color: #2563eb; }
+  .badge-cool { background: #f0fdf4; color: #15803d; }
+  .badge-tool { background: #fffbeb; color: #d97706; }
+  .item { padding: 14px 0; border-bottom: 1px solid #f3f4f6; direction: rtl; text-align: right; }
+  .item:last-child { border-bottom: none; padding-bottom: 0; }
+  .item-hero { padding: 14px; border-radius: 10px; border-bottom: none; margin-bottom: 12px; }
+  .section-dev .item-hero { background: #f5f3ff; border: 2px solid #ddd6fe; }
+  .section-design .item-hero { background: #eff6ff; border: 2px solid #bfdbfe; }
+  .section-cool .item-hero { background: #f0fdf4; border: 2px solid #bbf7d0; }
+  .section-tool .item { background: #fffbeb; border: 2px solid #fde68a; border-radius: 10px; padding: 14px; }
+  .item-hero .item-title { font-size: 15px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; letter-spacing: 0.3px; }
+  .tag-now { background: #fff7ed; color: #c2410c; }
+  .tag-fyi { background: #eff6ff; color: #1d4ed8; }
+  .tag-future { background: #faf5ff; color: #7c3aed; }
+  .item-title { font-size: 14px; font-weight: 600; color: #111827; text-align: right; margin-bottom: 3px; line-height: 1.4; }
+  .item-source { font-size: 11px; color: #9ca3af; margin-bottom: 6px; text-align: right; }
+  .item-source a { color: #6b7280; text-decoration: none; }
+  .item-summary { font-size: 13px; color: #6b7280; text-align: right; line-height: 1.6; }
+  .footer { text-align: center; margin-top: 8px; font-size: 11px; color: #d1d5db; padding: 16px 0; direction: rtl; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-eyebrow">Weekly AI Digest</div>
+  <h1>📡 מה קרה השבוע ב-AI</h1>
+  <div class="date">שבוע של 27 בנובמבר 2026 &nbsp;·&nbsp; 27.11.2026</div>
+  <div class="header-meta">5 פריטים &nbsp;·&nbsp; ~2 דק' קריאה</div>
+</div>
+
+<div class="tldr">
+  <span class="tldr-title">השבוע בשניה</span>
+  <div class="tldr-row">
+    <span class="tldr-label">🔥 הכי חשוב</span>
+    <span class="tldr-text">Claude Fable 5.2 ו-Mythos 5.2 (9.11). Fable 5.2 הוא ברירת המחדל של Claude Code מגרסה 2.1.321.</span>
+  </div>
+  <div class="tldr-row">
+    <span class="tldr-label">🤯 הכי מגניב</span>
+    <span class="tldr-text">Tencent Hy4 המלא (4.11): ראייה ושליטה במחשב, זמין דרך API. המשקולות הפתוחות עוד לא יצאו.</span>
+  </div>
+  <div class="tldr-row">
+    <span class="tldr-label">🛠 כדאי לנסות</span>
+    <span class="tldr-text">השבוע אין כלי חדש שעבר את הבדיקה נגד הדיגסטים הקודמים, אז מדלגים.</span>
+  </div>
+</div>
+
+<div class="section section-dev">
+  <div class="section-header"><span class="section-badge badge-dev">AI בפיתוח ובנייה</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Claude Fable 5.2 ו-Mythos 5.2: מודל חדש של Anthropic</div>
+    <div class="item-source"><a href="https://en.wikipedia.org/wiki/Claude_Mythos">Anthropic · Wikipedia</a> &nbsp;·&nbsp; <a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">Claude Code 2.1.321</a></div>
+    <div class="item-summary">Fable 5.2 יצא ב-9.11 כמודל הראשי של Anthropic. Mythos 5.2 הוא אותו בסיס בלי חלק מהגנות הסייבר והביולוגיה, ונגיש רק למשתמשים מאושרים. ב-Claude Code 2.1.321 הוא הפך לברירת המחדל של Fable. התאריך חוזר על כמה מקורות, אבל רובם אתרי מעקב, כדאי לוודא מול ההכרזה של Anthropic.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-fyi">👀 שווה לדעת</span>
+    <div class="item-title">Claude Code 2.1.325: תיקון אבטחה בפענוח תגובות zstd</div>
+    <div class="item-source"><a href="https://raw.githubusercontent.com/anthropics/claude-code/v2.1.325/CHANGELOG.md">Anthropic · changelog</a></div>
+    <div class="item-summary">הגרסה מתקנת בעיית אבטחה בפענוח תגובות דחוסות ב-zstd. כדאי לעדכן. בנוסף נוסף טיפ בספינר ב-VS Code להרצה מחדש של תא notebook.</div>
+  </div>
+</div>
+
+<div class="section section-design">
+  <div class="section-header"><span class="section-badge badge-design">AI בעיצוב</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-fyi">👀 שווה לדעת</span>
+    <div class="item-title">Figma: ייבוא וייצוא משתנים כ-JSON, ו-npm ב-Figma Make</div>
+    <div class="item-source"><a href="https://www.figma.com/release-notes/archive/?page=2">Figma · release notes</a></div>
+    <div class="item-summary">בהערות השחרור של Figma שתי היכולות מסומנות כ'נפרסות בנובמבר'. ייבוא וייצוא משתנים כקבצי JSON, וייבוא חבילות npm ל-Figma Make, שימושי למערכות עיצוב שחיות בקוד. השנה לא מופיעה בדף, ולא מצאתי אישור שהן זמינות לכולם.</div>
+  </div>
+</div>
+
+<div class="section section-cool">
+  <div class="section-header"><span class="section-badge badge-cool">חדש ומגניב</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Tencent Hy4: המודל המלא יצא, עם ראייה ושליטה במחשב</div>
+    <div class="item-source"><a href="https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/">TechNode</a> &nbsp;·&nbsp; <a href="https://www.scmp.com/tech/big-tech/article/3373227/tencent-unveils-hy4-open-weight-ai-race-deepseek-zai-alibaba-heats?pgtype=live">SCMP</a></div>
+    <div class="item-summary">ב-4.11 Tencent הוציאה את Hy4 המלא דרך API ומוצרים שלה. המודל מבין תמונה ויודע לשלוט במחשב (computer use). המשקולות הפתוחות וכרטיס המודל עוד לא פורסמו. המחיר זהה לתצוגה המקדימה. הביצועים הם לפי Tencent עצמה, בלי אימות עצמאי.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-fyi">👀 שווה לדעת</span>
+    <div class="item-title">GPT-6.2 Astra ו-Sol: OpenAI, דווח על 17.11</div>
+    <div class="item-source"><a href="https://tecadmin.net/november-2026-ai-model-releases/">tecadmin</a> &nbsp;·&nbsp; <a href="https://beevr.ai/blog/ai-coding-agents-november-2026">BeevR</a></div>
+    <div class="item-summary">שני המודלים מופיעים בכמה מקורות כשחררו ב-17.11, וגם ב-Codex וב-GitHub Copilot. המקורות לא מסכימים על השמות ועל התמחור, והשם לא מתיישב עם הדיגסט של 23.10 שכתב ש-GPT-6.1 Astra בוטל. מסומן כלא מאומת עד הכרזה רשמית.</div>
+  </div>
+</div>
+
+<div class="section section-tool">
+  <div class="section-header"><span class="section-badge badge-tool">כלי אחד לנסות</span></div>
+  <div class="item">
+    <div class="item-summary">השבוע אין כלי חדש שעבר את הבדיקה נגד הדיגסטים הקודמים, אז הסקציה הזו לא מולאה. לא מוסיפים כלי רק כדי למלא מקום.</div>
+  </div>
+</div>
+
+<div class="footer">
+  נוצר אוטומטית ע"י הסוכנים של אור &nbsp;·&nbsp; Weekly AI Digest &nbsp;·&nbsp; 27.11.2026
+</div>
+
+</body>
+</html>
