@@ -1,4 +1,5 @@
 [
+  { "title": "Efficiency Audit — 03.12.2026", "headline": "Session Start נמדד בבייטים (65K, 4 קבצים) ולא בטוקנים — צריך /context להשוואה ל-18K; תמחור Haiku 5.5 עדיין לא אומת; ארכוב לא נדרש השבוע", "date": "3 בדצמבר 2026", "file": "2026-12-03.html" },
   { "title": "Efficiency Audit — 19.11.2026", "headline": "לוח המודלים תוקן (Fable 5.2 הופיע; מחירים אומתו מול Anthropic); feedback-system ב-95% מהתקרה — ארכוב אוטומטי יופעל לבד; RTK מנוף חדש עם רלוונטיות נמוכה", "date": "19 בנובמבר 2026", "file": "2026-11-19.html" },
   { "title": "Efficiency Audit — 12.11.2026", "headline": "ארכוב learning-log בוצע (25.2K→20K); מדידת Session Start בטוקנים ותמחור המודלים עדיין לא מאומתים", "date": "12 בנובמבר 2026", "file": "2026-11-12.html" },
   { "title": "Efficiency Audit — 29.10.2026", "headline": "שלוש הזדמנויות קטנות: ערך מ-28.10 מתחת לארכיון, בדיקת /doctor ל-CLAUDE.md, תמחור לא מאומת; learning-log ו-feedback-system על התקרה (25K)", "date": "29 באוקטובר 2026", "file": "2026-10-29.html" },
