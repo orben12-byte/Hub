@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly AI Digest — 25.12.2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; background: #f5f5f5; color: #111827; max-width: 600px; margin: 0 auto; padding: 32px 16px; line-height: 1.6; direction: rtl; text-align: right; }
+  .header { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 28px 24px 24px; margin-bottom: 16px; text-align: right; direction: rtl; }
+  .header-eyebrow { font-size: 11px; font-weight: 600; color: #9ca3af; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; }
+  .header h1 { font-size: 26px; font-weight: 700; color: #111827; letter-spacing: -0.5px; margin-bottom: 6px; }
+  .header .date { font-size: 13px; color: #6b7280; margin-bottom: 8px; }
+  .header-meta { display: inline-block; font-size: 11px; color: #9ca3af; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 999px; padding: 3px 10px; margin-top: 4px; }
+  .tldr { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px 20px 12px; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .tldr-title { font-size: 10px; font-weight: 700; color: #9ca3af; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; display: block; }
+  .tldr-row { padding: 10px 0; border-bottom: 1px solid #f3f4f6; direction: rtl; text-align: right; }
+  .tldr-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .tldr-label { display: block; font-size: 10px; font-weight: 600; color: #9ca3af; margin-bottom: 3px; text-align: right; letter-spacing: 0.5px; }
+  .tldr-text { display: block; font-size: 13px; color: #374151; text-align: right; line-height: 1.5; }
+  .section { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .section-header { display: block; margin-bottom: 16px; direction: rtl; text-align: right; }
+  .section-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.3px; }
+  .badge-dev { background: #f3f0ff; color: #7c3aed; }
+  .badge-design { background: #eff6ff; color: #2563eb; }
+  .badge-cool { background: #f0fdf4; color: #15803d; }
+  .badge-tool { background: #fffbeb; color: #d97706; }
+  .item { padding: 14px 0; border-bottom: 1px solid #f3f4f6; direction: rtl; text-align: right; }
+  .item:last-child { border-bottom: none; padding-bottom: 0; }
+  .item-hero { padding: 14px; border-radius: 10px; border-bottom: none; margin-bottom: 12px; }
+  .section-dev .item-hero { background: #f5f3ff; border: 2px solid #ddd6fe; }
+  .section-design .item-hero { background: #eff6ff; border: 2px solid #bfdbfe; }
+  .section-cool .item-hero { background: #f0fdf4; border: 2px solid #bbf7d0; }
+  .section-tool .item-hero { background: #fffbeb; border: 2px solid #fde68a; }
+  .item-hero .item-title { font-size: 15px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; letter-spacing: 0.3px; }
+  .tag-now { background: #fff7ed; color: #c2410c; }
+  .tag-fyi { background: #eff6ff; color: #1d4ed8; }
+  .tag-future { background: #faf5ff; color: #7c3aed; }
+  .item-title { font-size: 14px; font-weight: 600; color: #111827; text-align: right; margin-bottom: 3px; line-height: 1.4; }
+  .item-source { font-size: 11px; color: #9ca3af; margin-bottom: 6px; text-align: right; }
+  .item-source a { color: #6b7280; text-decoration: none; }
+  .item-summary { font-size: 13px; color: #6b7280; text-align: right; line-height: 1.6; }
+  .tool-detail { background: #ffffff; border: 1px solid #fde68a; border-radius: 8px; padding: 14px; margin-top: 12px; }
+  .tool-detail-row { margin-bottom: 10px; text-align: right; }
+  .tool-detail-row:last-child { margin-bottom: 0; }
+  .tool-detail-label { display: block; font-size: 10px; font-weight: 700; color: #d97706; margin-bottom: 2px; text-align: right; letter-spacing: 0.5px; text-transform: uppercase; }
+  .tool-detail-text { display: block; font-size: 13px; color: #374151; line-height: 1.5; text-align: right; }
+  .tool-link { display: inline-block; margin-top: 12px; font-size: 12px; font-weight: 700; color: #ffffff; text-decoration: none; padding: 7px 18px; border-radius: 999px; background: #d97706; }
+  .footer { text-align: center; margin-top: 8px; font-size: 11px; color: #d1d5db; padding: 16px 0; direction: rtl; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-eyebrow">Weekly AI Digest</div>
+  <h1>📡 מה קרה השבוע ב-AI</h1>
+  <div class="date">שבוע של 25 בדצמבר 2026 &nbsp;·&nbsp; 25.12.2026</div>
+  <div class="header-meta">10 פריטים &nbsp;·&nbsp; ~4 דק' קריאה</div>
+</div>
+
+<div class="tldr">
+  <span class="tldr-title">השבוע בשניה</span>
+  <div class="tldr-row">
+    <span class="tldr-label">🔥 הכי חשוב</span>
+    <span class="tldr-text">Claude Opus 5.6 ו-Sonnet 5.6 יצאו באותו מחיר, עם עד פי 2 שימוש עד 3.1.</span>
+  </div>
+  <div class="tldr-row">
+    <span class="tldr-label">🤯 הכי מגניב</span>
+    <span class="tldr-text">GPT-Ada של OpenAI יצר סרטון שלם מפרומפט אחד, אבל רק שותפים נבחרים מקבלים גישה.</span>
+  </div>
+  <div class="tldr-row">
+    <span class="tldr-label">🛠 כדאי לנסות</span>
+    <span class="tldr-text">Claude 3D Builds: מתארים חפץ ומורידים קובץ 3MF למדפסת.</span>
+  </div>
+</div>
+
+<div class="section section-dev">
+  <div class="section-header"><span class="section-badge badge-dev">AI בפיתוח ובנייה</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Claude Opus 5.6 ו-Sonnet 5.6 יצאו, והם ברירת המחדל ב-Claude Code</div>
+    <div class="item-source"><a href="https://www.anthropic.com/news/claude-opus-5-6">Anthropic · הכרזה רשמית · 21.12</a></div>
+    <div class="item-summary">אותו מחיר כמו 5.5. לפי Anthropic, השיפור הבולט ב-Opus הוא בראייה ובתפיסה מרחבית: front-end, תרשימים ומודלים בתלת-ממד. <strong>לשים לב:</strong> רמת המאמץ מתחילה ב-medium, ומה ששמרת ל-5.5 לא עובר. מגדירים מחדש עם /effort. <strong>בונוס חג:</strong> עד פי 2 שימוש בתוכניות בתשלום שעומדות בתנאים, עד 3.1 (בישראל: 4.1 ב-02:00).</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Claude Code 2.1.352–2.1.358: תיקונים שנוגעים ל-Windows</div>
+    <div class="item-source"><a href="https://code.claude.com/docs/en/changelog">Anthropic · changelog רשמי · 17–24.12</a></div>
+    <div class="item-summary">תוקן באג שבו היסטוריית שיחה איבדה הודעות כשתוכנת סנכרון או אנטי-וירוס נעלה את הקובץ. חיפוש הקבצים מהיר יותר. יש גם התראה כשממשיכים בטרמינל שיחה שעדיין פתוחה באפליקציה, ואזהרה כש-MEMORY.md חורג מ-200 שורות או 25KB.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Google Antigravity 2.43: סוכנים בענן לכל חשבון אישי</div>
+    <div class="item-source"><a href="https://antigravity.google/changelog">Google · changelog רשמי · 22.12</a></div>
+    <div class="item-summary">Remote Agents, סוכנים שרצים בענן ולא על המחשב שלך, נפתחו לכל התוכניות האישיות. נוספו גם ערכות נושא מותאמות וסנכרון plugins בין המחשב לענן. מעניין רק אם אתה רוצה חלופה ל-Claude Code.</div>
+  </div>
+</div>
+
+<div class="section section-design">
+  <div class="section-header"><span class="section-badge badge-design">AI בעיצוב</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Figma: מעדכנים הנחיות של design system דרך הסוכן או MCP</div>
+    <div class="item-source"><a href="https://www.figma.com/release-notes/">Figma · release notes · 16.12</a></div>
+    <div class="item-summary">אפשר לפתוח הנחיות קיימות בעורך, לבקש מהסוכן לשנות אותן, או להוסיף, לערוך ולמחוק אותן בכל הספרייה דרך MCP. כלומר, אפשר לנהל אותן מכלי שמחובר ל-Figma MCP, כמו Claude Code. צריך לפרסם את הספרייה כדי שהסוכנים ישתמשו בשינויים.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Figma Specs: וידאו, code layers וייצוא ל-PDF</div>
+    <div class="item-source"><a href="https://www.figma.com/release-notes/">Figma · release notes · 17.12</a></div>
+    <div class="item-summary">אפשר להוסיף למפרט סרטון שמראה איך אינטראקציה עובדת, לגרור לתוכו code layer, לתייג אנשים ולייצא הכל ל-PDF. שימושי למסירה ללקוח או למפתח שלא עובד ב-Figma.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Adobe מוסיפה מתג שמכבה את כל ה-AI הגנרטיבי</div>
+    <div class="item-source"><a href="https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud">Adobe · בלוג רשמי · 16.12</a></div>
+    <div class="item-summary">מתחיל ב-Photoshop וב-Lightroom, ושאר Creative Cloud בהמשך. טוב לדעת אם לקוח דורש עבודה בלי AI: כלים גנרטיביים של Adobe מצמידים לקובץ מטא-דאטה שמציינת שימוש ב-AI.</div>
+  </div>
+</div>
+
+<div class="section section-cool">
+  <div class="section-header"><span class="section-badge badge-cool">חדש ומגניב</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Gemini Helium: המודל המהיר החדש של גוגל</div>
+    <div class="item-source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google · בלוג רשמי · 18.12</a></div>
+    <div class="item-summary">מחליף את Gemini 4 Hydrogen. לפי גוגל הוא צורך יותר מ-40% פחות טוקנים בפלט. זמין באפליקציית Gemini, בחיפוש וב-AI Studio, וב-API יש גם מסלול חינמי. מתאים לאוטומציות קטנות שרצות הרבה.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-fyi">👀 שווה לדעת</span>
+    <div class="item-title">GPT-Ada: המודל ש-OpenAI לא פותחת לציבור</div>
+    <div class="item-source"><a href="https://openai.com/index/voyager/">OpenAI · הכרזה רשמית · 21.12</a></div>
+    <div class="item-summary">נגיש רק לשותפים בתוכנית Voyager, בהם AMD, Shopify ו-Epic Games. ב-OpenAI מציגים סרטון שלם שנוצר מפרומפט אחד ומהרצה אחת. אין תאריך לשחרור כללי, וההתרשמויות מגיעות משותפים של OpenAI ולא מבדיקה עצמאית.</div>
+  </div>
+  <div class="item">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Muse Video 2 של Meta: יוצר ועורך וידאו עם סאונד</div>
+    <div class="item-source"><a href="https://research.meta.ai/blog/muse-video2-and-image2">Meta · בלוג המחקר · 16.12</a></div>
+    <div class="item-summary">קליפים של 4 עד 30 שניות ב-720p, מטקסט או מתמונה, וגם עריכה של וידאו קיים. עולה 0.08$ לשנייה דרך ה-API, כלומר כ-0.80$ לקליפ של 10 שניות. האורך והרזולוציה לפי ThursdAI.</div>
+  </div>
+</div>
+
+<div class="section section-tool">
+  <div class="section-header"><span class="section-badge badge-tool">כלי אחד לנסות</span></div>
+  <div class="item item-hero">
+    <span class="tag tag-now">⚡ עכשיו</span>
+    <div class="item-title">Claude 3D Builds: מתארים חפץ, מקבלים קובץ להדפסה</div>
+    <div class="item-source"><a href="https://support.claude.com/en/articles/19151300">Anthropic · מרכז העזרה · בטא</a></div>
+    <div class="item-summary">סוג חדש של artifact לעיצוב חפצים פיזיים. נבחר כי יש לך מדפסת, והקובץ יוצא מוכן ל-slicer.</div>
+    <div class="tool-detail">
+      <div class="tool-detail-row"><span class="tool-detail-label">מה זה</span><span class="tool-detail-text">Claude בונה מודל, ואתה משנה מידות, מסמן מה לתקן ומייצא ל-3MF, STL או STEP. אפשר לצרף סקיצה או קובץ SVG.</span></div>
+      <div class="tool-detail-row"><span class="tool-detail-label">למה לך</span><span class="tool-detail-text">וו, מעמד או שלט קטן, בלי ללמוד תוכנת CAD. זמין ב-Pro, Max ו-Ultra. עיצוב צורך יותר מכסה משיחה רגילה, אז כדאי לנסות בזמן בונוס החג.</span></div>
+      <div class="tool-detail-row"><span class="tool-detail-label">צעד ראשון</span><span class="tool-detail-text">לכתוב ל-Claude:<br><bdi dir="ltr">"Use 3D Builds to design a headphone hook for a 25 mm desk, PLA"</bdi><br>אחר כך Build it, לבחור מדפסת, ו-Download 3MF.</span></div>
+    </div>
+    <a class="tool-link" href="https://support.claude.com/en/articles/19151300">לפרטים ←</a>
+  </div>
+</div>
+
+<div class="footer">
+  נוצר אוטומטית ע"י הסוכנים של אור &nbsp;·&nbsp; Weekly AI Digest &nbsp;·&nbsp; 25.12.2026
+</div>
+
+</body>
+</html>
