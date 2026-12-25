@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔍 Alt Hunt — 25 December 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #2c2f35;
+      color: #c8ccd4;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      direction: ltr;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+
+    .container { max-width: 720px; margin: 0 auto; }
+
+    .header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid #3a3d44;
+      margin-bottom: 32px;
+    }
+
+    .header-meta {
+      font-size: 11px;
+      color: #6a6d75;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #e07070;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .header .tagline {
+      font-size: 13px;
+      color: #6a6d75;
+      font-style: italic;
+    }
+
+    .stats-bar {
+      display: flex;
+      margin-bottom: 32px;
+      border: 1px solid #3a3d44;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #252830;
+    }
+
+    .stat {
+      flex: 1;
+      padding: 14px 16px;
+      border-right: 1px solid #3a3d44;
+    }
+
+    .stat:last-child { border-right: none; }
+
+    .stat-val {
+      font-size: 20px;
+      font-weight: 700;
+      color: #e07070;
+      display: block;
+    }
+
+    .stat-key {
+      font-size: 10px;
+      color: #6a6d75;
+      display: block;
+      margin-top: 3px;
+      letter-spacing: 0.08em;
+    }
+
+    .section { margin-bottom: 28px; }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #70a070;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background-color: #3a3d44;
+    }
+
+    .item {
+      background-color: #252830;
+      border: 1px solid #3a3d44;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 8px;
+    }
+
+    .item-key {
+      font-size: 10px;
+      font-weight: 600;
+      color: #6a6d75;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .item-val {
+      font-size: 13px;
+      color: #c8ccd4;
+      line-height: 1.7;
+    }
+
+    .item-val a { color: #70a070; text-decoration: none; }
+    .item-val a:hover { text-decoration: underline; }
+
+    .item-val strong {
+      color: #d8dce4;
+      font-weight: 600;
+    }
+
+    .item.highlight {
+      border-color: #70a07040;
+      background-color: #1e2a1e;
+    }
+    .item.highlight .item-key { color: #70a070; }
+
+    .item.dim {
+      border-color: #32353c;
+      background-color: #222428;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #3a3d44;
+      text-align: center;
+      font-size: 11px;
+      color: #6a6d75;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="header-meta">AUTOMATED WEEKLY SCAN · COVERS DEC 18 – DEC 25</div>
+      <h1>🔍 Alternative Hunter</h1>
+      <div class="tagline">Free alternatives to Claude Pro — December 25, 2026</div>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat"><span class="stat-val">STAY</span><span class="stat-key">ON CLAUDE PRO</span></div>
+      <div class="stat"><span class="stat-val">1</span><span class="stat-key">WORTH WATCHING</span></div>
+      <div class="stat"><span class="stat-val">0</span><span class="stat-key">PASS ALL FILTERS</span></div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">⚠️ CORRECTION</div>
+      <div class="item">
+        <span class="item-key">THE LOCAL BACKUP IS NOT INSTALLED</span>
+        <div class="item-val">Earlier reports said to update Ollama. A check of this PC today found <strong>no Ollama install and no model files</strong>, only a leftover settings folder. There is nothing to update. A local backup would need a fresh install.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">🔥 WHAT'S NEW</div>
+      <div class="item highlight">
+        <span class="item-key">NVIDIA DORY 2.0 4B (DEC 22) — WATCH</span>
+        <div class="item-val">A 4B model that runs the same layers several times. Community quantized files are 2.8–4.4GB, so the weights fit 8GB. NVIDIA's own tests put it ahead of Gemma 4 12B on most benchmarks (SWE-bench Verified 65.5 vs 47.3); no independent test found. <strong>Not yet:</strong> English only, <a href="https://github.com/ggml-org/llama.cpp/pull/32766">llama.cpp support</a> is not merged, and the official steps need a source build on Linux.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">JUNIE LOCAL (JETBRAINS) — QWEN4-35B ON A 12GB GPU</span>
+        <div class="item-val"><a href="https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/">Free local coding agent</a> with a one-command Windows install. Needs an NVIDIA card with <strong>12GB or more</strong>. This PC has 8GB.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">OLLAMA v0.40.25 (DEC 19) AND v0.40.26 (DEC 24)</span>
+        <div class="item-val">More reliable tool calling with Muse Glimmer and faster streaming of long responses. The Claude Code speedup is for the MLX engine. Claude Desktop with Ollama is still macOS only: the docs say Windows support is coming soon.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">NEW MODELS THAT DON'T FIT THIS PC</span>
+        <div class="item-val"><strong>Muse Glimmer 1.5</strong> (Meta, 30B): 19GB. <strong>Mistral 5 Nano</strong> (95B): 53GB. <strong>Mistral 5 Flash</strong> (422B): 232GB.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">OPEN WEBUI v0.14.3 (DEC 18)</span>
+        <div class="item-val">Security fixes. Update right away if you run it.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">CLAUDE CODE v2.1.353 → v2.1.358 (DEC 18 – DEC 24)</span>
+        <div class="item-val">Opus 5.6 and Sonnet 5.6 are now the defaults on most plans. The release notes read mention no free option. A large <a href="https://news.ycombinator.com/item?id=51019938">Hacker News thread</a> (1,642 points) complains that Claude blocks security work.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">🎯 FILTER RESULTS</div>
+      <div class="item highlight">
+        <span class="item-key">DORY 2.0 4B — WATCH</span>
+        <div class="item-val">F1 ❓ untested, English only · F2 ❌ source build on Linux · F3 ⚠️ official docs, no independent test · F4 ✅ 2.8–4.4GB weights</div>
+      </div>
+      <div class="item">
+        <span class="item-key">JUNIE LOCAL + QWEN4-35B — REJECTED</span>
+        <div class="item-val">F1 ⚠️ coding agent, Hebrew untested · F2 ✅ one command · F3 ⚠️ official, early preview · F4 ❌ 12GB minimum</div>
+      </div>
+      <div class="item">
+        <span class="item-key">MUSE GLIMMER 1.5 / MISTRAL 5 NANO — REJECTED</span>
+        <div class="item-val">F1 ❓ untested · F2 ✅ · F3 ✅ · F4 ❌ 19GB / 53GB</div>
+      </div>
+      <div class="item dim">
+        <span class="item-key">OLLAMA + CLAUDE CODE + GEMMA 4 12B — POSSIBLE BACKUP</span>
+        <div class="item-val">F1 ✅ · F2 ✅ · F3 ✅ · F4 ✅ ~7.6GB, partial offload · Not installed today</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">✅ VERDICT</div>
+      <div class="item">
+        <div class="item-val"><strong>Stay on Claude Pro.</strong> Nothing to do this week. Check Dory again once llama.cpp support is merged, for English and code tasks. For Hebrew writing, Gemma 4 12B remains the local candidate.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Alternative Hunter · automated scan · 25 December 2026<br>
+      Sources read directly: GitHub releases, Ollama library and docs, NVIDIA model card, JetBrains blog, Hacker News<br>
+      Reddit blocked automated reading. X and YouTube not checked. No model was run on this PC.
+    </div>
+
+  </div>
+</body>
+</html>
