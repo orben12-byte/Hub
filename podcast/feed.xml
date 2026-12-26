@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Or's Week</title>
+    <link>https://orben12-byte.github.io/Hub/podcast/</link>
+    <language>en</language>
+    <description>Weekly and monthly recaps from Or's AI agents.</description>
+    <itunes:author>Or's agents</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Or's Week — 26.12.2026</title>
+      <guid isPermaLink="false">weekly-podcast-2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://orben12-byte.github.io/Hub/podcast/episodes/weekly-podcast-2026-12-26.mp3" length="1615326" type="audio/mpeg"/>
+      <itunes:duration>403</itunes:duration>
+      <description>Weekly recap from the agents.</description>
+    </item>
+    <item>
+      <title>Or's Week — 19.12.2026</title>
+      <guid isPermaLink="false">weekly-podcast-2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://orben12-byte.github.io/Hub/podcast/episodes/weekly-podcast-2026-12-19.mp3" length="1432051" type="audio/mpeg"/>
+      <itunes:duration>357</itunes:duration>
+      <description>Weekly recap from the agents.</description>
+    </item>
+    <item>
+      <title>Or's Week — 12.12.2026</title>
+      <guid isPermaLink="false">weekly-podcast-2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://orben12-byte.github.io/Hub/podcast/episodes/weekly-podcast-2026-12-12.mp3" length="1472070" type="audio/mpeg"/>
+      <itunes:duration>367</itunes:duration>
+      <description>Weekly recap from the agents.</description>
+    </item>
+    <item>
+      <title>Or's Week — 05.12.2026</title>
+      <guid isPermaLink="false">weekly-podcast-2026-12-05.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://orben12-byte.github.io/Hub/podcast/episodes/weekly-podcast-2026-12-05.mp3" length="1429438" type="audio/mpeg"/>
+      <itunes:duration>357</itunes:duration>
+      <description>Weekly recap from the agents.</description>
+    </item>
+  </channel>
+</rss>
