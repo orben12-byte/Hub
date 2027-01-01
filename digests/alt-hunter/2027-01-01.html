@@ -189,12 +189,16 @@
         <div class="item-val"><a href="https://huggingface.co/FermionResearch/Neutrino-2">A 26B model squeezed to 4.8GB</a>. Runs on Windows with one pip install, free for personal use. <strong>Why not:</strong> an 8GB card only holds 32K context, and Unsloth says Claude Desktop needs about 41K. Hebrew is not on its language list. One user saw <a href="https://huggingface.co/FermionResearch/Neutrino-2/discussions/18">164 identical tool calls in a row</a>; a fix shipped Dec 28.</div>
       </div>
       <div class="item">
+        <span class="item-key">AJAX-9B + ODYSSEUS (PEWDIEPIE, DEC 31) — SEPARATE WORKSPACE</span>
+        <div class="item-val"><a href="https://data.pewdiepie.com/">Ajax</a> is a 9B model tuned for web search and tool use. <a href="https://github.com/odysseus-dev/odysseus">Odysseus</a> is the free workspace it was built for: chat, agents, email, calendar, documents. The 4-bit file is 5.8GB and runs on Windows without Docker. GAIA 54.7% vs 26.2% for its base model (52.2% in 4-bit), by its makers' own tests.<br><strong>Why not instead of Claude:</strong> Ajax is not recommended outside Odysseus, so the agents would need adapting to a new app. No Hebrew information found.<br><strong>Security:</strong> <a href="https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace">a serious flaw</a> let a malicious news headline run commands on the PC. It is fixed, so use version 1.0.4 or later only. Ajax's refusals were removed on purpose.</div>
+      </div>
+      <div class="item">
         <span class="item-key">SECURITY: POISONED MODEL FILES</span>
         <div class="item-val"><a href="https://quesma.com/blog/gguf-backdoor/">Quesma showed</a> that 4 lines added to a GGUF file can make a coding agent run a hidden command. They also cite real cases, including an “uncensored” Qwen4 that spread malware. <strong>Download only from the model's maker or a known publisher.</strong></div>
       </div>
       <div class="item">
         <span class="item-key">SMALL MODELS</span>
-        <div class="item-val"><strong>Dory 2.0 4B:</strong> <a href="https://github.com/ggml-org/llama.cpp/pull/32766">llama.cpp support</a> still not merged; NVIDIA posted an official 4.6GB file. English only.<br><strong><a href="https://huggingface.co/pewdsiepie/Ajax-9B-GGUF">Ajax-9B</a>:</strong> 5.8GB, but its makers don't recommend it outside the Odysseus app.<br><strong><a href="https://huggingface.co/SimeronAI/Marlin-4B">Marlin-4B</a>:</strong> 2.7GB, English only.</div>
+        <div class="item-val"><strong>Dory 2.0 4B:</strong> <a href="https://github.com/ggml-org/llama.cpp/pull/32766">llama.cpp support</a> still not merged; NVIDIA posted an official 4.6GB file. English only.<br><strong><a href="https://huggingface.co/SimeronAI/Marlin-4B">Marlin-4B</a>:</strong> 2.7GB, English only.</div>
       </div>
       <div class="item dim">
         <span class="item-key">NO CHANGE</span>
@@ -217,8 +221,8 @@
         <div class="item-val">F1 ❌ English only · F2 ❌ source build · F3 ⚠️ official only · F4 ✅ 4.6GB</div>
       </div>
       <div class="item dim">
-        <span class="item-key">AJAX-9B — REJECTED</span>
-        <div class="item-val">F1 ❌ built for Odysseus · F2 ❓ not checked · F3 ⚠️ official only · F4 ✅ 5.8GB</div>
+        <span class="item-key">AJAX-9B + ODYSSEUS — NOT A REPLACEMENT</span>
+        <div class="item-val">F1 ❌ separate workspace, Hebrew unknown · F2 ⚠️ one Windows script, needs Git and Python · F3 ⚠️ official only, flaw fixed · F4 ✅ 5.8GB</div>
       </div>
     </div>
 
