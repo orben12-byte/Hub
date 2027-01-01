@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔍 Alt Hunt — 1 January 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #2c2f35;
+      color: #c8ccd4;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      direction: ltr;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+
+    .container { max-width: 720px; margin: 0 auto; }
+
+    .header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid #3a3d44;
+      margin-bottom: 32px;
+    }
+
+    .header-meta {
+      font-size: 11px;
+      color: #6a6d75;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #70a070;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .header .tagline {
+      font-size: 13px;
+      color: #6a6d75;
+      font-style: italic;
+    }
+
+    .stats-bar {
+      display: flex;
+      margin-bottom: 32px;
+      border: 1px solid #3a3d44;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #252830;
+    }
+
+    .stat {
+      flex: 1;
+      padding: 14px 16px;
+      border-right: 1px solid #3a3d44;
+    }
+
+    .stat:last-child { border-right: none; }
+
+    .stat-val {
+      font-size: 20px;
+      font-weight: 700;
+      color: #70a070;
+      display: block;
+    }
+
+    .stat-key {
+      font-size: 10px;
+      color: #6a6d75;
+      display: block;
+      margin-top: 3px;
+      letter-spacing: 0.08em;
+    }
+
+    .section { margin-bottom: 28px; }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #70a070;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background-color: #3a3d44;
+    }
+
+    .item {
+      background-color: #252830;
+      border: 1px solid #3a3d44;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 8px;
+    }
+
+    .item-key {
+      font-size: 10px;
+      font-weight: 600;
+      color: #6a6d75;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .item-val {
+      font-size: 13px;
+      color: #c8ccd4;
+      line-height: 1.7;
+    }
+
+    .item-val a { color: #70a070; text-decoration: none; }
+    .item-val a:hover { text-decoration: underline; }
+
+    .item-val strong {
+      color: #d8dce4;
+      font-weight: 600;
+    }
+
+    .item.highlight {
+      border-color: #70a07040;
+      background-color: #1e2a1e;
+    }
+    .item.highlight .item-key { color: #70a070; }
+
+    .item.dim {
+      border-color: #32353c;
+      background-color: #222428;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #3a3d44;
+      text-align: center;
+      font-size: 11px;
+      color: #6a6d75;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="header-meta">AUTOMATED WEEKLY SCAN · COVERS DEC 25 – JAN 1</div>
+      <h1>🔍 Alternative Hunter</h1>
+      <div class="tagline">Free alternatives to Claude Pro — January 1, 2027</div>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat"><span class="stat-val">STAY</span><span class="stat-key">ON CLAUDE PRO</span></div>
+      <div class="stat"><span class="stat-val">1</span><span class="stat-key">WORTH TRYING</span></div>
+      <div class="stat"><span class="stat-val">?</span><span class="stat-key">HEBREW UNTESTED</span></div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">⚠️ CORRECTION</div>
+      <div class="item highlight">
+        <span class="item-key">QWEN4-35B DOES RUN ON 8GB</span>
+        <div class="item-val">The Dec 18 and Dec 25 reports rejected it for its size. That was wrong: most of the model sits in RAM and only the active parts go to the GPU. Users report these speeds on Windows 11 with 8GB VRAM and 32GB RAM:<br>• <a href="https://colemaxwell.dev/posts/qwen4-35b-a3b-q4-km-on-an-8gb-rtx-3070/">RTX 3070 desktop</a>: <strong>49–57 tok/s</strong><br>• <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/91">RTX 2000 Ada laptop</a>: 52–57 tok/s<br>• <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/108">RTX 5060 laptop</a>: 32 tok/s in plain llama.cpp<br>• <a href="https://www.digitalpeakai.com/blog/qwen4-35b-a3b-prefill-tuning-on-8gb-rtx-3070.html">RTX 3070 laptop</a>: 22–24 tok/s<br>None of these used Unsloth Desktop itself, and nothing was run on this PC.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">🔥 WHAT'S NEW</div>
+      <div class="item highlight">
+        <span class="item-key">UNSLOTH DESKTOP + NEW QWEN4 FILES (DEC 28 – DEC 31) — TRY</span>
+        <div class="item-val">A free, open-source Windows app, still in beta. Its docs say it connects a local model to <a href="https://unsloth.ai/docs/basics/claude-code">Claude Code and to Claude Desktop on Windows</a>. Ollama's Claude Desktop link is still macOS only. Unsloth reports 53 tok/s with 8GB VRAM, or 95 with a special cache (the maker's own numbers).</div>
+      </div>
+      <div class="item">
+        <span class="item-key">NEUTRINO-2 (DEC 23) — MISSED LAST WEEK</span>
+        <div class="item-val"><a href="https://huggingface.co/FermionResearch/Neutrino-2">A 26B model squeezed to 4.8GB</a>. Runs on Windows with one pip install, free for personal use. <strong>Why not:</strong> an 8GB card only holds 32K context, and Unsloth says Claude Desktop needs about 41K. Hebrew is not on its language list. One user saw <a href="https://huggingface.co/FermionResearch/Neutrino-2/discussions/18">164 identical tool calls in a row</a>; a fix shipped Dec 28.</div>
+      </div>
+      <div class="item">
+        <span class="item-key">SECURITY: POISONED MODEL FILES</span>
+        <div class="item-val"><a href="https://quesma.com/blog/gguf-backdoor/">Quesma showed</a> that 4 lines added to a GGUF file can make a coding agent run a hidden command. They also cite real cases, including an “uncensored” Qwen4 that spread malware. <strong>Download only from the model's maker or a known publisher.</strong></div>
+      </div>
+      <div class="item">
+        <span class="item-key">SMALL MODELS</span>
+        <div class="item-val"><strong>Dory 2.0 4B:</strong> <a href="https://github.com/ggml-org/llama.cpp/pull/32766">llama.cpp support</a> still not merged; NVIDIA posted an official 4.6GB file. English only.<br><strong><a href="https://huggingface.co/pewdsiepie/Ajax-9B-GGUF">Ajax-9B</a>:</strong> 5.8GB, but its makers don't recommend it outside the Odysseus app.<br><strong><a href="https://huggingface.co/SimeronAI/Marlin-4B">Marlin-4B</a>:</strong> 2.7GB, English only.</div>
+      </div>
+      <div class="item dim">
+        <span class="item-key">NO CHANGE</span>
+        <div class="item-val">No new Ollama, Open WebUI or Claude Code release since the last report. Claude Code is not listed in Claude's free plan.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">🎯 FILTER RESULTS</div>
+      <div class="item highlight">
+        <span class="item-key">QWEN4-35B + UNSLOTH DESKTOP — TRY</span>
+        <div class="item-val">F1 ❓ connects to Claude Code, Hebrew untested · F2 ✅ 3 steps · F3 ⚠️ official docs and 4 user reports, no video checked · F4 ⚠️ works with RAM offload, RAM close to full</div>
+      </div>
+      <div class="item">
+        <span class="item-key">NEUTRINO-2 — REJECTED FOR THIS ROLE</span>
+        <div class="item-val">F1 ❌ 32K context, Hebrew not listed · F2 ✅ 2 steps · F3 ⚠️ official, with bug reports · F4 ✅ 4.8GB</div>
+      </div>
+      <div class="item">
+        <span class="item-key">DORY 2.0 4B — WATCH</span>
+        <div class="item-val">F1 ❌ English only · F2 ❌ source build · F3 ⚠️ official only · F4 ✅ 4.6GB</div>
+      </div>
+      <div class="item dim">
+        <span class="item-key">AJAX-9B — REJECTED</span>
+        <div class="item-val">F1 ❌ built for Odysseus · F2 ❓ not checked · F3 ⚠️ official only · F4 ✅ 5.8GB</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">✅ VERDICT</div>
+      <div class="item">
+        <span class="item-key">STAY ON CLAUDE PRO</span>
+        <div class="item-val">Qwen4 is a backup candidate, not a proven replacement. To try it (about a 32GB download):<br>1. Install <a href="https://unsloth.ai/docs/desktop">Unsloth Desktop</a>.<br>2. Load <strong>unsloth/Qwen4-35B-A3B-GGUF</strong>, version UD-IQ4_XS, with 65,536 context.<br>3. In Settings &gt; Agents, click Connect beside Claude Desktop. Disconnect brings back the normal Claude.<br><strong>The deciding test:</strong> one Hebrew post, compared with the same post from Claude.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Alternative Hunter · automated scan · 1 January 2027<br>
+      Sources read directly: GitHub releases, Unsloth docs, Hugging Face model cards and discussions, Ollama library and docs, Hacker News<br>
+      Reddit blocked automated reading. X and YouTube not checked. Speeds are user reports on different setups.
+    </div>
+
+  </div>
+</body>
+</html>
